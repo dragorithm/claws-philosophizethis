@@ -1,5 +1,5 @@
 {
-  "name": "philosophizethis",
+  "name": "claws-philosophizethis",
   "version": "1.0.0",
   "description": "Transcript scraper for the Philosophize This! podcast",
   "private": true,

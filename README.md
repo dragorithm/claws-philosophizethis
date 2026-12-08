@@ -1,4 +1,4 @@
-# Philosophize This! transcript archive
+# claws-philosophizethis
 
 Unofficial transcript scraper and a local archive of the
 [Philosophize This!](https://www.philosophizethis.org/) podcast.
