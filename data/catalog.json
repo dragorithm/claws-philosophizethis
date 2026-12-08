@@ -1,0 +1,982 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.philosophizethis.org/transcript/episode-001-transcript"
+  },
+  {
+    "id": 2,
+    "url": "https://www.philosophizethis.org/transcript/episode-2-transcript"
+  },
+  {
+    "id": 3,
+    "url": "https://www.philosophizethis.org/transcript/socrates-sophists-episode-3-transcript"
+  },
+  {
+    "id": 4,
+    "url": "https://www.philosophizethis.org/transcript/plato-episode-4-transcript"
+  },
+  {
+    "id": 5,
+    "url": "https://www.philosophizethis.org/transcript/episode-5-aristotles-ethics-transcript"
+  },
+  {
+    "id": 6,
+    "url": "https://www.philosophizethis.org/transcript/episode-006-transcript"
+  },
+  {
+    "id": 7,
+    "url": "https://www.philosophizethis.org/transcript/episode-007-transcript"
+  },
+  {
+    "id": 8,
+    "url": "https://www.philosophizethis.org/transcript/episode-008-transcript"
+  },
+  {
+    "id": 9,
+    "url": "https://www.philosophizethis.org/transcript/episode-009-transcript"
+  },
+  {
+    "id": 10,
+    "url": "https://www.philosophizethis.org/transcript/episode-10-transcript"
+  },
+  {
+    "id": 11,
+    "url": "https://www.philosophizethis.org/transcript/stoicism-early-cynics-episode-11-transcript"
+  },
+  {
+    "id": 12,
+    "url": "https://www.philosophizethis.org/transcript/episode-12-transcript"
+  },
+  {
+    "id": 13,
+    "url": "https://www.philosophizethis.org/transcript/skeptics-episode-13-transcript"
+  },
+  {
+    "id": 14,
+    "url": "https://www.philosophizethis.org/transcript/end-of-antiquity-philosophy-episode-14-transcript"
+  },
+  {
+    "id": 15,
+    "url": "https://www.philosophizethis.org/transcript/philosophy-of-plotinus-episode-15-transcript"
+  },
+  {
+    "id": 16,
+    "url": "https://www.philosophizethis.org/transcript/saint-augustine-philosophy-episode-16-transcript"
+  },
+  {
+    "id": 17,
+    "url": "https://www.philosophizethis.org/transcript/boethius-philosophy-episode-17-transcript"
+  },
+  {
+    "id": 18,
+    "url": "https://www.philosophizethis.org/transcript/avicenna-philosophy-episode-18-transcript"
+  },
+  {
+    "id": 19,
+    "url": "https://www.philosophizethis.org/transcript/islamic-truths-episode-19-transcript"
+  },
+  {
+    "id": 20,
+    "url": "https://www.philosophizethis.org/transcript/episode-20-two-medival-approaches-to-god-transcript"
+  },
+  {
+    "id": 21,
+    "url": "https://www.philosophizethis.org/transcript/saint-thomas-aquinas-philosophy"
+  },
+  {
+    "id": 22,
+    "url": "https://www.philosophizethis.org/transcript/renaissance-philosophy-episode-22-transcript"
+  },
+  {
+    "id": 23,
+    "url": "https://www.philosophizethis.org/transcript/machiavelli-protestant-reformation-episode-23-transcript"
+  },
+  {
+    "id": 24,
+    "url": "https://www.philosophizethis.org/transcript/philosophy-michel-de-montaigne-episode-24-transcript"
+  },
+  {
+    "id": 25,
+    "url": "https://www.philosophizethis.org/transcript/episode-025-transcript"
+  },
+  {
+    "id": 26,
+    "url": "https://www.philosophizethis.org/transcript/hobbes-pt-1-transcript"
+  },
+  {
+    "id": 27,
+    "url": "https://www.philosophizethis.org/transcript/thomas-hobbes-transcript"
+  },
+  {
+    "id": 28,
+    "url": "https://www.philosophizethis.org/transcript/descartes-pt-1-transcript"
+  },
+  {
+    "id": 29,
+    "url": "https://www.philosophizethis.org/transcript/descartes-pt-2-transcript"
+  },
+  {
+    "id": 30,
+    "url": "https://www.philosophizethis.org/transcript/god-exists-transcript"
+  },
+  {
+    "id": 31,
+    "url": "https://www.philosophizethis.org/transcript/pascals-wager-transcript"
+  },
+  {
+    "id": 32,
+    "url": "https://www.philosophizethis.org/transcript/pascal-pt-2-transcript"
+  },
+  {
+    "id": 33,
+    "url": "https://www.philosophizethis.org/transcript/spinoza-pt-1-transcript"
+  },
+  {
+    "id": 34,
+    "url": "https://www.philosophizethis.org/transcript/spinoza-pt-2-transcript"
+  },
+  {
+    "id": 35,
+    "url": "https://www.philosophizethis.org/transcript/john-locke-pt-1"
+  },
+  {
+    "id": 36,
+    "url": "https://www.philosophizethis.org/transcript/john-locke-pt-2-transcript"
+  },
+  {
+    "id": 37,
+    "url": "https://www.philosophizethis.org/transcript/leibniz-pt-1-transcript"
+  },
+  {
+    "id": 38,
+    "url": "https://www.philosophizethis.org/transcript/leibniz-pt-2-transcript"
+  },
+  {
+    "id": 39,
+    "url": "https://www.philosophizethis.org/transcript/episode-39-transcript"
+  },
+  {
+    "id": 40,
+    "url": "https://www.philosophizethis.org/transcript/transcript-episode-40"
+  },
+  {
+    "id": 41,
+    "url": "https://www.philosophizethis.org/transcript/episode-41-transcript"
+  },
+  {
+    "id": 42,
+    "url": "https://www.philosophizethis.org/transcript/episode-42-transcript"
+  },
+  {
+    "id": 43,
+    "url": "https://www.philosophizethis.org/transcript/episode-43-transcript"
+  },
+  {
+    "id": 44,
+    "url": "https://www.philosophizethis.org/transcript/episode-44-transcript"
+  },
+  {
+    "id": 45,
+    "url": "https://www.philosophizethis.org/transcript/transcript-government"
+  },
+  {
+    "id": 46,
+    "url": "https://www.philosophizethis.org/transcript/episode-46-transcript"
+  },
+  {
+    "id": 47,
+    "url": "https://www.philosophizethis.org/transcript/episode-47-transcript"
+  },
+  {
+    "id": 48,
+    "url": "https://www.philosophizethis.org/transcript/transcript-episode-48"
+  },
+  {
+    "id": 49,
+    "url": "https://www.philosophizethis.org/transcript/episode-49-transcript"
+  },
+  {
+    "id": 50,
+    "url": "https://www.philosophizethis.org/transcript/episode-50-transcript"
+  },
+  {
+    "id": 51,
+    "url": "https://www.philosophizethis.org/transcript/episode-51-transcript"
+  },
+  {
+    "id": 52,
+    "url": "https://www.philosophizethis.org/transcript/episode-52-transcript"
+  },
+  {
+    "id": 53,
+    "url": "https://www.philosophizethis.org/transcript/episode-53-transcript"
+  },
+  {
+    "id": 54,
+    "url": "https://www.philosophizethis.org/transcript/episode-54-transcript"
+  },
+  {
+    "id": 55,
+    "url": "https://www.philosophizethis.org/transcript/episode-055-transcript"
+  },
+  {
+    "id": 56,
+    "url": "https://www.philosophizethis.org/transcript/episode-056-transcript"
+  },
+  {
+    "id": 57,
+    "url": "https://www.philosophizethis.org/transcript/episode-57-transcript"
+  },
+  {
+    "id": 58,
+    "url": "https://www.philosophizethis.org/transcript/episode-58-transcript"
+  },
+  {
+    "id": 59,
+    "url": "https://www.philosophizethis.org/transcript/episode-59-transcript"
+  },
+  {
+    "id": 60,
+    "url": "https://www.philosophizethis.org/transcript/episode-60-transcript"
+  },
+  {
+    "id": 61,
+    "url": "https://www.philosophizethis.org/transcript/episode-61-transcript"
+  },
+  {
+    "id": 62,
+    "url": "https://www.philosophizethis.org/transcript/episode-62-transcript"
+  },
+  {
+    "id": 63,
+    "url": "https://www.philosophizethis.org/transcript/episode-63-transcript"
+  },
+  {
+    "id": 64,
+    "url": "https://www.philosophizethis.org/transcript/episode-64-transcript"
+  },
+  {
+    "id": 65,
+    "url": "https://www.philosophizethis.org/transcript/episode-065-transcript"
+  },
+  {
+    "id": 66,
+    "url": "https://www.philosophizethis.org/transcript/episode-066-transcript"
+  },
+  {
+    "id": 67,
+    "url": "https://www.philosophizethis.org/transcript/episode-067-transcript"
+  },
+  {
+    "id": 68,
+    "url": "https://www.philosophizethis.org/transcript/episode-068-transcript"
+  },
+  {
+    "id": 69,
+    "url": "https://www.philosophizethis.org/transcript/episode-069-transcript"
+  },
+  {
+    "id": 70,
+    "url": "https://www.philosophizethis.org/transcript/episode-070-transcript"
+  },
+  {
+    "id": 71,
+    "url": "https://www.philosophizethis.org/transcript/episode-071-transcript"
+  },
+  {
+    "id": 72,
+    "url": "https://www.philosophizethis.org/transcript/episode-72-transcript"
+  },
+  {
+    "id": 73,
+    "url": "https://www.philosophizethis.org/transcript/episode-73-transcript"
+  },
+  {
+    "id": 74,
+    "url": "https://www.philosophizethis.org/transcript/episode-74-transcript"
+  },
+  {
+    "id": 75,
+    "url": "https://www.philosophizethis.org/transcript/episode-075-transcript"
+  },
+  {
+    "id": 76,
+    "url": "https://www.philosophizethis.org/transcript/episode-76-transcript"
+  },
+  {
+    "id": 77,
+    "url": "https://www.philosophizethis.org/transcript/episode-77-transcript"
+  },
+  {
+    "id": 78,
+    "url": "https://www.philosophizethis.org/transcript/episode-078-transcript"
+  },
+  {
+    "id": 79,
+    "url": "https://www.philosophizethis.org/transcript/episode-79-transcript"
+  },
+  {
+    "id": 80,
+    "url": "https://www.philosophizethis.org/transcript/episode-080-transcript"
+  },
+  {
+    "id": 81,
+    "url": "https://www.philosophizethis.org/transcript/episode-81-transcript"
+  },
+  {
+    "id": 82,
+    "url": "https://www.philosophizethis.org/transcript/episode-82-transcript"
+  },
+  {
+    "id": 83,
+    "url": "https://www.philosophizethis.org/transcript/episode-83-transcript"
+  },
+  {
+    "id": 84,
+    "url": "https://www.philosophizethis.org/transcript/episode-84-transcript"
+  },
+  {
+    "id": 85,
+    "url": "https://www.philosophizethis.org/transcript/episode-85-transcript"
+  },
+  {
+    "id": 86,
+    "url": "https://www.philosophizethis.org/transcript/episode-086-transcript"
+  },
+  {
+    "id": 87,
+    "url": "https://www.philosophizethis.org/transcript/episode-87-transcript"
+  },
+  {
+    "id": 88,
+    "url": "https://www.philosophizethis.org/transcript/episode-088-transcript"
+  },
+  {
+    "id": 89,
+    "url": "https://www.philosophizethis.org/transcript/episode-089-transcript"
+  },
+  {
+    "id": 90,
+    "url": "https://www.philosophizethis.org/transcript/episode-090-transcript"
+  },
+  {
+    "id": 91,
+    "url": "https://www.philosophizethis.org/transcript/episode-091-transcript"
+  },
+  {
+    "id": 92,
+    "url": "https://www.philosophizethis.org/transcript/episode-092-transcript"
+  },
+  {
+    "id": 93,
+    "url": "https://www.philosophizethis.org/transcript/episode-93-transcript"
+  },
+  {
+    "id": 94,
+    "url": "https://www.philosophizethis.org/transcript/episode-094-transcript"
+  },
+  {
+    "id": 95,
+    "url": "https://www.philosophizethis.org/transcript/episode-095-transcript"
+  },
+  {
+    "id": 96,
+    "url": "https://www.philosophizethis.org/transcript/episode-096-transcript"
+  },
+  {
+    "id": 97,
+    "url": "https://www.philosophizethis.org/transcript/episode-97-transcript"
+  },
+  {
+    "id": 98,
+    "url": "https://www.philosophizethis.org/transcript/episode-98-transcript"
+  },
+  {
+    "id": 99,
+    "url": "https://www.philosophizethis.org/transcript/episode-99-transcript"
+  },
+  {
+    "id": 100,
+    "url": "https://www.philosophizethis.org/transcript/episode-100-transcript"
+  },
+  {
+    "id": 101,
+    "url": "https://www.philosophizethis.org/transcript/episode-101-transcript"
+  },
+  {
+    "id": 102,
+    "url": "https://www.philosophizethis.org/transcript/episode-102-transcript"
+  },
+  {
+    "id": 103,
+    "url": "https://www.philosophizethis.org/transcript/episode-103-transcript"
+  },
+  {
+    "id": 104,
+    "url": "https://www.philosophizethis.org/transcript/episode-104-transcript"
+  },
+  {
+    "id": 105,
+    "url": "https://www.philosophizethis.org/transcript/episode-105-transcript"
+  },
+  {
+    "id": 106,
+    "url": "https://www.philosophizethis.org/transcript/episode-106-transcript"
+  },
+  {
+    "id": 107,
+    "url": "https://www.philosophizethis.org/transcript/episode-107-transcript"
+  },
+  {
+    "id": 108,
+    "url": "https://www.philosophizethis.org/transcript/episode-108-transcript"
+  },
+  {
+    "id": 109,
+    "url": "https://www.philosophizethis.org/transcript/episode-109-transcript"
+  },
+  {
+    "id": 110,
+    "url": "https://www.philosophizethis.org/transcript/episode-110-transcript"
+  },
+  {
+    "id": 111,
+    "url": "https://www.philosophizethis.org/transcript/episode-111-transcript"
+  },
+  {
+    "id": 112,
+    "url": "https://www.philosophizethis.org/transcript/episode-112-transcript"
+  },
+  {
+    "id": 113,
+    "url": "https://www.philosophizethis.org/transcript/episode-113-transcript"
+  },
+  {
+    "id": 114,
+    "url": "https://www.philosophizethis.org/transcript/episode-114-transcript"
+  },
+  {
+    "id": 115,
+    "url": "https://www.philosophizethis.org/transcript/episode-115-transcript"
+  },
+  {
+    "id": 116,
+    "url": "https://www.philosophizethis.org/transcript/episode-116-transcript"
+  },
+  {
+    "id": 117,
+    "url": "https://www.philosophizethis.org/transcript/episode-117-transcript"
+  },
+  {
+    "id": 118,
+    "url": "https://www.philosophizethis.org/transcript/episode-118-transcript"
+  },
+  {
+    "id": 119,
+    "url": "https://www.philosophizethis.org/transcript/episode-119-transcript"
+  },
+  {
+    "id": 120,
+    "url": "https://www.philosophizethis.org/transcript/episode-120-transcript"
+  },
+  {
+    "id": 121,
+    "url": "https://www.philosophizethis.org/transcript/episode-121-transcript"
+  },
+  {
+    "id": 122,
+    "url": "https://www.philosophizethis.org/transcript/episode-122-transcript"
+  },
+  {
+    "id": 123,
+    "url": "https://www.philosophizethis.org/transcript/episode-123-transcript"
+  },
+  {
+    "id": 124,
+    "url": "https://www.philosophizethis.org/transcript/episode-124-transcript"
+  },
+  {
+    "id": 125,
+    "url": "https://www.philosophizethis.org/transcript/episode-125-transcript"
+  },
+  {
+    "id": 126,
+    "url": "https://www.philosophizethis.org/transcript/episode-126-transcript"
+  },
+  {
+    "id": 127,
+    "url": "https://www.philosophizethis.org/transcript/episode-127-transcript"
+  },
+  {
+    "id": 128,
+    "url": "https://www.philosophizethis.org/transcript/episode-128-transcript"
+  },
+  {
+    "id": 129,
+    "url": "https://www.philosophizethis.org/transcript/episode-129-transcript"
+  },
+  {
+    "id": 130,
+    "url": "https://www.philosophizethis.org/transcript/episode-130-transcript"
+  },
+  {
+    "id": 131,
+    "url": "https://www.philosophizethis.org/transcript/episode-131-transcript"
+  },
+  {
+    "id": 132,
+    "url": "https://www.philosophizethis.org/transcript/episode-132-transcript"
+  },
+  {
+    "id": 133,
+    "url": "https://www.philosophizethis.org/transcript/episode-133-transcript"
+  },
+  {
+    "id": 134,
+    "url": "https://www.philosophizethis.org/transcript/episode-134-transcript"
+  },
+  {
+    "id": 135,
+    "url": "https://www.philosophizethis.org/transcript/episode-135-transcript"
+  },
+  {
+    "id": 136,
+    "url": "https://www.philosophizethis.org/transcript/episode-136-transcript"
+  },
+  {
+    "id": 137,
+    "url": "https://www.philosophizethis.org/transcript/episode-137-transcript"
+  },
+  {
+    "id": 138,
+    "url": "https://www.philosophizethis.org/transcript/episode-138-transcript"
+  },
+  {
+    "id": 139,
+    "url": "https://www.philosophizethis.org/transcript/episode-139-transcript"
+  },
+  {
+    "id": 140,
+    "url": "https://www.philosophizethis.org/transcript/episode-140-transcript"
+  },
+  {
+    "id": 141,
+    "url": "https://www.philosophizethis.org/transcript/episode-141-transcript"
+  },
+  {
+    "id": 142,
+    "url": "https://www.philosophizethis.org/transcript/episode-142-transcript"
+  },
+  {
+    "id": 143,
+    "url": "https://www.philosophizethis.org/transcript/episode-143-transcript"
+  },
+  {
+    "id": 144,
+    "url": "https://www.philosophizethis.org/transcript/episode-144-transcript"
+  },
+  {
+    "id": 145,
+    "url": "https://www.philosophizethis.org/transcript/episode-145-transcript"
+  },
+  {
+    "id": 146,
+    "url": "https://www.philosophizethis.org/transcript/episode-146-transcript"
+  },
+  {
+    "id": 147,
+    "url": "https://www.philosophizethis.org/transcript/episode-147-transcript"
+  },
+  {
+    "id": 148,
+    "url": "https://www.philosophizethis.org/transcript/episode-148-transcript"
+  },
+  {
+    "id": 149,
+    "url": "https://www.philosophizethis.org/transcript/episode-149-transcript"
+  },
+  {
+    "id": 150,
+    "url": "https://www.philosophizethis.org/transcript/episode-150-transcript"
+  },
+  {
+    "id": 151,
+    "url": "https://www.philosophizethis.org/transcript/episode-151-transcript"
+  },
+  {
+    "id": 152,
+    "url": "https://www.philosophizethis.org/transcript/episode-152-transcript"
+  },
+  {
+    "id": 153,
+    "url": "https://www.philosophizethis.org/transcript/episode-153-transcript"
+  },
+  {
+    "id": 154,
+    "url": "https://www.philosophizethis.org/transcript/episode-154-transcript"
+  },
+  {
+    "id": 155,
+    "url": "https://www.philosophizethis.org/transcript/episode-155-transcript"
+  },
+  {
+    "id": 156,
+    "url": "https://www.philosophizethis.org/transcript/episode-156-transcript"
+  },
+  {
+    "id": 157,
+    "url": "https://www.philosophizethis.org/transcript/episode-157-transcript"
+  },
+  {
+    "id": 158,
+    "url": "https://www.philosophizethis.org/transcript/episode-158-transcript"
+  },
+  {
+    "id": 159,
+    "url": "https://www.philosophizethis.org/transcript/episode-159-transcript"
+  },
+  {
+    "id": 160,
+    "url": "https://www.philosophizethis.org/transcript/episode-160-transcript"
+  },
+  {
+    "id": 161,
+    "url": "https://www.philosophizethis.org/transcript/episode-161-transcript"
+  },
+  {
+    "id": 162,
+    "url": "https://www.philosophizethis.org/transcript/episode-162-transcript"
+  },
+  {
+    "id": 163,
+    "url": "https://www.philosophizethis.org/transcript/episode-163-transcript"
+  },
+  {
+    "id": 164,
+    "url": "https://www.philosophizethis.org/transcript/episode-164-transcript"
+  },
+  {
+    "id": 165,
+    "url": "https://www.philosophizethis.org/transcript/episode-165-transcript"
+  },
+  {
+    "id": 166,
+    "url": "https://www.philosophizethis.org/transcript/episode-166-transcript"
+  },
+  {
+    "id": 167,
+    "url": "https://www.philosophizethis.org/transcript/episode-167-transcript"
+  },
+  {
+    "id": 168,
+    "url": "https://www.philosophizethis.org/transcript/episode-168-transcript"
+  },
+  {
+    "id": 169,
+    "url": "https://www.philosophizethis.org/transcript/episode-169-transcript"
+  },
+  {
+    "id": 170,
+    "url": "https://www.philosophizethis.org/transcript/episode-170-transcript"
+  },
+  {
+    "id": 171,
+    "url": "https://www.philosophizethis.org/transcript/episode-171-transcript"
+  },
+  {
+    "id": 172,
+    "url": "https://www.philosophizethis.org/transcript/episode-172-transcript"
+  },
+  {
+    "id": 173,
+    "url": "https://www.philosophizethis.org/transcript/episode-173-transcript"
+  },
+  {
+    "id": 174,
+    "url": "https://www.philosophizethis.org/transcript/episode-174-transcript"
+  },
+  {
+    "id": 175,
+    "url": "https://www.philosophizethis.org/transcript/episode-175-transcript"
+  },
+  {
+    "id": 176,
+    "url": "https://www.philosophizethis.org/transcript/episode-176-transcript"
+  },
+  {
+    "id": 177,
+    "url": "https://www.philosophizethis.org/transcript/episode-177-transcript"
+  },
+  {
+    "id": 178,
+    "url": "https://www.philosophizethis.org/transcript/episode-178-transcript"
+  },
+  {
+    "id": 179,
+    "url": "https://www.philosophizethis.org/transcript/episode-179-transcript"
+  },
+  {
+    "id": 180,
+    "url": "https://www.philosophizethis.org/transcript/episode-180-transcript"
+  },
+  {
+    "id": 181,
+    "url": "https://www.philosophizethis.org/transcript/episode-181-transcript"
+  },
+  {
+    "id": 182,
+    "url": "https://www.philosophizethis.org/transcript/episode-182-transcript"
+  },
+  {
+    "id": 183,
+    "url": "https://www.philosophizethis.org/transcript/episode-183-transcript"
+  },
+  {
+    "id": 184,
+    "url": "https://www.philosophizethis.org/transcript/episode-184-transcript"
+  },
+  {
+    "id": 185,
+    "url": "https://www.philosophizethis.org/transcript/episode-185-transcript"
+  },
+  {
+    "id": 186,
+    "url": "https://www.philosophizethis.org/transcript/episode-186-transcript"
+  },
+  {
+    "id": 187,
+    "url": "https://www.philosophizethis.org/transcript/episode-187-transcript"
+  },
+  {
+    "id": 188,
+    "url": "https://www.philosophizethis.org/transcript/episode-188-transcript"
+  },
+  {
+    "id": 189,
+    "url": "https://www.philosophizethis.org/transcript/episode-189-transcript"
+  },
+  {
+    "id": 190,
+    "url": "https://www.philosophizethis.org/transcript/episode-190-transcript"
+  },
+  {
+    "id": 191,
+    "url": "https://www.philosophizethis.org/transcript/episode-191-transcript"
+  },
+  {
+    "id": 192,
+    "url": "https://www.philosophizethis.org/transcript/episode-192-transcript"
+  },
+  {
+    "id": 193,
+    "url": "https://www.philosophizethis.org/transcript/episode-193-transcript"
+  },
+  {
+    "id": 194,
+    "url": "https://www.philosophizethis.org/transcript/episode-194-transcript"
+  },
+  {
+    "id": 195,
+    "url": "https://www.philosophizethis.org/transcript/episode-195-transcript"
+  },
+  {
+    "id": 196,
+    "url": "https://www.philosophizethis.org/transcript/episode-196-transcript"
+  },
+  {
+    "id": 197,
+    "url": "https://www.philosophizethis.org/transcript/episode-197-transcript"
+  },
+  {
+    "id": 198,
+    "url": "https://www.philosophizethis.org/transcript/episode-198-transcript"
+  },
+  {
+    "id": 199,
+    "url": "https://www.philosophizethis.org/transcript/episode-199-transcript"
+  },
+  {
+    "id": 200,
+    "url": "https://www.philosophizethis.org/transcript/episode-200-transcript"
+  },
+  {
+    "id": 201,
+    "url": "https://www.philosophizethis.org/transcript/episode-201-transcript"
+  },
+  {
+    "id": 202,
+    "url": "https://www.philosophizethis.org/transcript/episode-202-transcript"
+  },
+  {
+    "id": 203,
+    "url": "https://www.philosophizethis.org/transcript/episode-203-transcript"
+  },
+  {
+    "id": 204,
+    "url": "https://www.philosophizethis.org/transcript/episode-204-transcript"
+  },
+  {
+    "id": 205,
+    "url": "https://www.philosophizethis.org/transcript/episode-205-transcript"
+  },
+  {
+    "id": 206,
+    "url": "https://www.philosophizethis.org/transcript/episode-206-transcript"
+  },
+  {
+    "id": 207,
+    "url": "https://www.philosophizethis.org/transcript/episode-207-transcript"
+  },
+  {
+    "id": 208,
+    "url": "https://www.philosophizethis.org/transcript/episode-208-transcript"
+  },
+  {
+    "id": 209,
+    "url": "https://www.philosophizethis.org/transcript/episode-209-transcript"
+  },
+  {
+    "id": 210,
+    "url": "https://www.philosophizethis.org/transcript/episode-210-transcript"
+  },
+  {
+    "id": 211,
+    "url": "https://www.philosophizethis.org/transcript/episode-211-transcript"
+  },
+  {
+    "id": 212,
+    "url": "https://www.philosophizethis.org/transcript/episode-212-transcript"
+  },
+  {
+    "id": 213,
+    "url": "https://www.philosophizethis.org/transcript/episode-213-transcript"
+  },
+  {
+    "id": 214,
+    "url": "https://www.philosophizethis.org/transcript/episode-214-transcript"
+  },
+  {
+    "id": 215,
+    "url": "https://www.philosophizethis.org/transcript/episode-215-transcript"
+  },
+  {
+    "id": 216,
+    "url": "https://www.philosophizethis.org/transcript/episode-216-transcript"
+  },
+  {
+    "id": 217,
+    "url": "https://www.philosophizethis.org/transcript/episode-217-transcript"
+  },
+  {
+    "id": 218,
+    "url": "https://www.philosophizethis.org/transcript/episode-218-transcript"
+  },
+  {
+    "id": 219,
+    "url": "https://www.philosophizethis.org/transcript/episode-219-transcript"
+  },
+  {
+    "id": 220,
+    "url": "https://www.philosophizethis.org/transcript/episode-220-transcript"
+  },
+  {
+    "id": 221,
+    "url": "https://www.philosophizethis.org/transcript/episode-221-transcript"
+  },
+  {
+    "id": 222,
+    "url": "https://www.philosophizethis.org/transcript/episode-222-transcript"
+  },
+  {
+    "id": 223,
+    "url": "https://www.philosophizethis.org/transcript/episode-223-transcript"
+  },
+  {
+    "id": 224,
+    "url": "https://www.philosophizethis.org/transcript/episode-224-transcript"
+  },
+  {
+    "id": 225,
+    "url": "https://www.philosophizethis.org/transcript/episode-225-transcript"
+  },
+  {
+    "id": 226,
+    "url": "https://www.philosophizethis.org/transcript/episode-226-transcript"
+  },
+  {
+    "id": 227,
+    "url": "https://www.philosophizethis.org/transcript/episode-227-transcript"
+  },
+  {
+    "id": 228,
+    "url": "https://www.philosophizethis.org/transcript/episode-228-transcript"
+  },
+  {
+    "id": 229,
+    "url": "https://www.philosophizethis.org/transcript/episode-229-transcript"
+  },
+  {
+    "id": 230,
+    "url": "https://www.philosophizethis.org/transcript/episode-230-transcript"
+  },
+  {
+    "id": 231,
+    "url": "https://www.philosophizethis.org/transcript/episode-231-transcript"
+  },
+  {
+    "id": 232,
+    "url": "https://www.philosophizethis.org/transcript/episode-232-transcript"
+  },
+  {
+    "id": 233,
+    "url": "https://www.philosophizethis.org/transcript/episode-233-transcript"
+  },
+  {
+    "id": 234,
+    "url": "https://www.philosophizethis.org/transcript/episode-234-transcript"
+  },
+  {
+    "id": 235,
+    "url": "https://www.philosophizethis.org/transcript/episode-235-transcript"
+  },
+  {
+    "id": 236,
+    "url": "https://www.philosophizethis.org/transcript/episode-236-transcript"
+  },
+  {
+    "id": 237,
+    "url": "https://www.philosophizethis.org/transcript/episode-237-transcript"
+  },
+  {
+    "id": 238,
+    "url": "https://www.philosophizethis.org/transcript/episode-238-transcript"
+  },
+  {
+    "id": 239,
+    "url": "https://www.philosophizethis.org/transcript/episode-239-transcript"
+  },
+  {
+    "id": 240,
+    "url": "https://www.philosophizethis.org/transcript/episode-240-transcript"
+  },
+  {
+    "id": 241,
+    "url": "https://www.philosophizethis.org/transcript/episode-241-transcript"
+  },
+  {
+    "id": 242,
+    "url": "https://www.philosophizethis.org/transcript/episode-242-transcript"
+  },
+  {
+    "id": 243,
+    "url": "https://www.philosophizethis.org/transcript/episode-243-transcript"
+  },
+  {
+    "id": 244,
+    "url": "https://www.philosophizethis.org/transcript/episode-244-transcript"
+  },
+  {
+    "id": 245,
+    "url": "https://www.philosophizethis.org/transcript/episode-245-transcript"
+  }
+]

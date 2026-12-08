@@ -1,0 +1,8 @@
+{
+  "js/ts.format.semicolons": "remove",
+  "editor.detectIndentation": false,
+  "editor.tabSize": 4,
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true
+}
